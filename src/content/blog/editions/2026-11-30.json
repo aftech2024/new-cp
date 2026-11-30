@@ -1,0 +1,69 @@
+{
+  "slug": "kabar-teknologi-2026-11-30",
+  "date": "2026-11-30",
+  "title": "Kabar Teknologi 30 November 2026: Insiden Siber SAP, Celah GeoServer dan Drupal, Serangan Berbantuan AI",
+  "description": "SAP selidiki insiden kode sumber di GitHub, CISA tambah celah GeoServer dan Drupal ke KEV, serangan berbantuan AI di Swiss, dan model Xing4.1.",
+  "items": [
+    {
+      "category": "security",
+      "headline": "SAP Selidiki Insiden Siber, Kode Sumber di GitHub Diduga Disalin dan Diubah",
+      "summary": "SAP mengonfirmasi sedang menyelidiki aktivitas mencurigakan di GitHub. Menurut sumber media Jerman, peretas memakai token autentikasi karyawan untuk menyalin dan mengubah kode sumber. SAP menyatakan belum menemukan bukti akses ke data bisnis pelanggan. Perusahaan dilaporkan mengganti kunci penandatanganan dan membatasi akses GitHub.",
+      "whyItMatters": "Pengguna SAP perlu memantau pemberitahuan resmi vendor dan memverifikasi integritas komponen yang diunduh. Insiden ini juga mengingatkan pentingnya pengamanan token developer dan repositori kode.",
+      "source": {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised",
+        "publishedAt": "2026-11-27T07:36:14.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "CISA Masukkan Dua Celah GeoServer dan Satu Celah Drupal ke Katalog KEV",
+      "summary": "CISA menambahkan tiga kerentanan ke katalog Known Exploited Vulnerabilities berdasarkan bukti eksploitasi aktif. Dua kerentanan ada di OSGeo GeoServer (XML injection dan otorisasi yang keliru) dan satu di Drupal Core. CISA mendorong semua organisasi memprioritaskan perbaikan kerentanan dalam katalog ini.",
+      "whyItMatters": "Organisasi yang menjalankan GeoServer untuk layanan peta atau situs berbasis Drupal sebaiknya segera memeriksa versi dan menerapkan patch. Telusuri pula tanda kompromi, terutama pada sistem yang terbuka ke internet.",
+      "source": {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "publishedAt": "2026-11-27T12:00:00.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Swiss Konfirmasi Serangan Berbantuan AI Tembus Operator Infrastruktur Kritis",
+      "summary": "Badan keamanan siber Swiss menyatakan penyerang yang memakai agen AI berhasil membobol sistem organisasi di negara itu dalam empat dari lima serangan terkonfirmasi. Ini adalah kasus pertama di Swiss. Tiga serangan menyasar operator infrastruktur kritis dan dua di antaranya berhasil, tanpa laporan gangguan besar.",
+      "whyItMatters": "Serangan berbantuan AI kini nyata, termasuk terhadap infrastruktur kritis. Operator di Indonesia perlu menguji kesiapan deteksi dan respons insiden terhadap serangan yang lebih cepat dan otomatis.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+        "publishedAt": "2026-11-27T06:04:20.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Kelompok Diduga Terkait Vietnam Mata-matai Organisasi di Asia Tenggara",
+      "summary": "SOCRadar melaporkan kelompok peretas yang diduga disponsori Vietnam, dinamai WeaveLotus, menyerang organisasi militer, pemerintahan, dan legislatif di Asia Tenggara. Tujuannya mengumpulkan intelijen terkait pertahanan dan perjanjian militer di Laut China Selatan. Laporan tersebut menyebut adanya lima intrusi, antara lain di Thailand.",
+      "whyItMatters": "Instansi pemerintah dan pertahanan di kawasan, termasuk Indonesia, berpotensi menjadi sasaran serupa. Pantau indikator serangan yang dirilis peneliti dan perketat pemantauan jaringan.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+        "publishedAt": "2026-11-27T16:36:11.000Z"
+      }
+    },
+    {
+      "category": "ai",
+      "headline": "China Mobile Rilis Model Open-Weight Xing4.1 yang Dilatih dengan Teknologi Lokal",
+      "summary": "Unit Xingchen AGI milik China Mobile merilis Xing4.1 Preview, model open-weight berparameter 285 miliar (17 miliar aktif) dengan context window satu juta token. Model ini dilatih memakai framework MindSpore dan 8.192 chip Ascend 910C dari Huawei, tanpa perangkat keras Barat.",
+      "whyItMatters": "Ekosistem AI di luar perangkat keras Barat makin matang dan menambah pilihan model open-weight. Organisasi yang mempertimbangkannya tetap perlu mengevaluasi kinerja, lisensi, dan risiko keamanan.",
+      "source": {
+        "name": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+        "publishedAt": "2026-11-30T00:09:45.000Z"
+      }
+    }
+  ],
+  "aftechNote": null,
+  "meta": {
+    "model": "claude-opus-5-5",
+    "generatedAt": "2026-11-30T03:59:50.216Z",
+    "reviewed": false
+  }
+}
