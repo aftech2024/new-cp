@@ -1,0 +1,69 @@
+{
+  "slug": "kabar-teknologi-2026-12-04",
+  "date": "2026-12-04",
+  "title": "Kabar Teknologi 4 Desember 2026: Celah Kernel Linux, Phishing Microsoft Entra, Celah Kritis CODESYS",
+  "description": "Celah firewall kernel Linux, phishing device code di Microsoft Entra, celah PLC CODESYS, patch RCE Django, dan desakan migrasi kriptografi pascakuantum.",
+  "items": [
+    {
+      "category": "security",
+      "headline": "Celah kernel Linux berusia 21 tahun memungkinkan bypass firewall lewat paket IPv6",
+      "summary": "Kerentanan CVE-2026-139281 pada subsistem Netfilter conntrack di kernel Linux memungkinkan penyerang jarak jauh tanpa autentikasi mengirim fragmen paket IPv6 khusus sehingga lalu lintas salah diklasifikasi dan lolos dari aturan firewall. Red Hat memberi skor CVSS 9,1, sedangkan Canonical menilainya 6,9. Patch upstream sudah tersedia, tetapi distribusi masih menyiapkan pembaruan.",
+      "whyItMatters": "Inventarisasi server dan firewall berbasis Linux yang menerima IPv6, pantau pembaruan dari vendor distribusi, dan nonaktifkan IPv6 pada sistem yang tidak memerlukannya sambil menunggu patch.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules",
+        "publishedAt": "2026-12-03T19:21:39.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Phishing device code daftarkan perangkat palsu di 305 tenant Microsoft Entra",
+      "summary": "Huntress mencatat 468 registrasi perangkat Windows palsu pada 326 identitas di 305 organisasi sepanjang November 2026. Korban dibujuk memasukkan kode sign-in buatan penyerang di halaman resmi Microsoft; token yang diperoleh dipakai mendaftarkan perangkat dan mendapatkan Primary Refresh Token untuk akses persisten ke OneDrive, SharePoint, dan Exchange.",
+      "whyItMatters": "Periksa daftar perangkat terdaftar di Entra ID, hapus perangkat mencurigakan sebelum reset kata sandi, dan blokir autentikasi device code lewat Conditional Access bila tidak dibutuhkan.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants",
+        "publishedAt": "2026-12-03T14:14:17.000Z"
+      }
+    },
+    {
+      "category": "iot",
+      "headline": "Celah kritis CODESYS Control memungkinkan pengambilalihan PLC tanpa kata sandi",
+      "summary": "Kerentanan kritis pada CODESYS Control, runtime yang dipakai PLC dari banyak produsen, memungkinkan penyerang menjalankan kode di controller tanpa kata sandi dan tanpa interaksi pengguna. Syaratnya hanya akses jaringan ke layanan online controller. Baru 13 dari 26 produk terdampak yang memiliki versi perbaikan.",
+      "whyItMatters": "Organisasi industri perlu mengidentifikasi PLC berbasis CODESYS, membatasi akses jaringan ke antarmuka pemrogramannya, dan memantau ketersediaan pembaruan dari produsen perangkat.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+        "publishedAt": "2026-12-03T17:43:10.000Z"
+      }
+    },
+    {
+      "category": "software",
+      "headline": "Django tambal celah RCE ‘Django4Shell’ yang detail PoC-nya sudah publik",
+      "summary": "Django merilis versi 6.1.4, 6.0.11, dan 5.2.20 yang menambal tujuh bug, termasuk CVE-2026-124827 (CVSS 8,8). Celah pada komponen RasterField GeoDjango ini memungkinkan penyerang terautentikasi menulis file sembarang ke server hingga berpotensi RCE, dan merupakan perbaikan lanjutan atas dua patch sebelumnya yang belum tuntas.",
+      "whyItMatters": "Tim yang memakai GeoDjango dengan PostGIS dan RasterField, terutama lewat admin, ModelForms, atau serializer yang dapat ditulis, sebaiknya segera memperbarui Django karena detail PoC sudah beredar.",
+      "source": {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce",
+        "publishedAt": "2026-12-03T12:13:50.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "AS dan raksasa teknologi desak percepatan migrasi ke kriptografi pascakuantum",
+      "summary": "NSA, CISA, dan ONCD menyerukan adopsi post-quantum cryptography (PQC) lebih cepat setelah pengembang AI secara tertutup melaporkan temuan yang memengaruhi kriptografi saat ini, tanpa menyebut algoritma terdampak. Delapan perusahaan, termasuk Amazon, Google, dan Microsoft, mendukung rekomendasi itu. Badan AS menilai ancamannya belum bersifat langsung dan meluas.",
+      "whyItMatters": "Mulai petakan sistem yang memakai algoritma rentan, rencanakan migrasi ke algoritma PQC yang disetujui NIST, dan pastikan perangkat keras baru mendukung perlindungan tahan kuantum.",
+      "source": {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography",
+        "publishedAt": "2026-12-03T13:51:00.000Z"
+      }
+    }
+  ],
+  "aftechNote": null,
+  "meta": {
+    "model": "claude-opus-5-5",
+    "generatedAt": "2026-12-03T22:00:26.901Z",
+    "reviewed": false
+  }
+}
