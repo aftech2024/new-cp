@@ -1,0 +1,69 @@
+{
+  "slug": "kabar-teknologi-2026-12-07",
+  "date": "2026-12-07",
+  "title": "Kabar Teknologi 7 Desember 2026: Kelemahan Kriptografi, Chrome Tolak CA P-256, Celah TeamCity",
+  "description": "OpenAI dan Anthropic temukan kelemahan kriptografi, Chrome tolak CA ECDSA P-256, celah TeamCity dieksploitasi, katalog KEV CISA, dan serangan AI otonom.",
+  "items": [
+    {
+      "category": "security",
+      "headline": "OpenAI dan Anthropic Temukan Kelemahan Kriptografi, Dorong Migrasi Post-Quantum",
+      "summary": "Saat menguji model yang belum dirilis, peneliti OpenAI dan Anthropic secara terpisah menemukan kelemahan matematis pada sebagian kriptografi yang melindungi internet. Temuan dilaporkan ke pemerintah AS; standar post-quantum NIST tidak terdampak dan tidak ada ancaman langsung bagi publik. Keduanya memajukan migrasi sistem sendiri ke semester pertama 2027.",
+      "whyItMatters": "Organisasi perlu menginventarisasi penggunaan kriptografi pada sertifikat, VPN, dan aplikasi, lalu menyusun peta jalan migrasi ke algoritma post-quantum.",
+      "source": {
+        "name": "OpenAI News",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "publishedAt": "2026-12-05T09:00:00.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Chrome Akan Berhenti Memercayai Kunci CA ECDSA P-256 Mulai 15 Maret 2027",
+      "summary": "Google mengumumkan Chrome akan berhenti memercayai situs yang rantai sertifikatnya bergantung pada kunci certificate authority (CA) jenis ECDSA P-256, salah satu jenis kunci paling umum di web, mulai 15 Maret 2027. Setelah tanggal itu, pengunjung situs terdampak akan melihat peringatan satu halaman penuh, bukan isi situs.",
+      "whyItMatters": "Periksa rantai sertifikat situs dan aplikasi web publik serta tanyakan rencana CA penerbit, agar layanan tidak terblokir di Chrome mulai Maret 2027.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+        "publishedAt": "2026-12-05T11:17:01.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Celah Kritis JetBrains TeamCity Dieksploitasi Sehari Setelah Diumumkan",
+      "summary": "Celah CVE-2026-136858 (CVSS 9.1) pada TeamCity On-Premises memungkinkan penyerang tanpa autentikasi menyamar sebagai build agent, mengakses secret, dan mengubah artefak build. JetBrains merilis perbaikan pada 2 Desember; menurut WatchTowr, eksploitasi terlihat sekitar sehari kemudian. Instans TeamCity Cloud sudah diperbarui otomatis.",
+      "whyItMatters": "Perbarui ke versi 2026.1.7, 2026.2.3, atau 2026.3, atau pasang plugin patch; batasi akses /app/agents ke IP tepercaya dan periksa IOC, terutama pada server yang terekspos internet.",
+      "source": {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure",
+        "publishedAt": "2026-12-04T10:51:24.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "CISA Tambahkan Celah PingIDM dan Azure API Management ke Katalog KEV",
+      "summary": "CISA memasukkan tiga kerentanan yang terbukti dieksploitasi ke katalog Known Exploited Vulnerabilities: dua celah izin pada Ping Identity PingIDM (CVE-2026-80325 dan CVE-2026-80326) serta celah otorisasi pada Microsoft Azure API Management (CVE-2026-139934). CISA mendorong semua organisasi memprioritaskan perbaikan kerentanan dalam katalog ini.",
+      "whyItMatters": "Pengguna PingIDM perlu segera memeriksa dan menambal sistemnya; pengguna Azure API Management sebaiknya meninjau panduan mitigasi dan konfigurasi otorisasi layanannya.",
+      "source": {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "publishedAt": "2026-12-04T12:00:00.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "FBI: Peretas Pakai Framework AI Otonom untuk Serang Pemerintah dan Infrastruktur Kritis",
+      "summary": "FBI memperingatkan bahwa peretas memakai framework AI otonom untuk menyerang organisasi pemerintah, penegak hukum, dan infrastruktur kritis di berbagai negara sejak setidaknya Oktober. Alat tersebut mengotomatiskan tahapan intrusi dari pengintaian hingga pencurian data, meski tetap diarahkan oleh penyerang manusia.",
+      "whyItMatters": "Instansi pemerintah dan operator infrastruktur kritis perlu mengantisipasi serangan yang lebih terotomatisasi dengan memperketat pemantauan dan mempercepat respons insiden.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+        "publishedAt": "2026-12-05T17:28:53.000Z"
+      }
+    }
+  ],
+  "aftechNote": null,
+  "meta": {
+    "model": "claude-opus-5-5",
+    "generatedAt": "2026-12-07T04:04:27.565Z",
+    "reviewed": false
+  }
+}
