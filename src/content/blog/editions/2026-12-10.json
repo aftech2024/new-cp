@@ -1,0 +1,69 @@
+{
+  "slug": "kabar-teknologi-2026-12-10",
+  "date": "2026-12-10",
+  "title": "Kabar Teknologi 10 Desember 2026: Celah NemesIIS ASP.NET, Zero-Day Cisco Email Gateway, RCE F5 BIG-IP",
+  "description": "Eksploitasi massal NemesIIS di ASP.NET/IIS, zero-day Cisco Secure Email Gateway, celah F5 BIG-IP, enam entri baru KEV CISA, dan NGINX2Root di Siemens.",
+  "items": [
+    {
+      "category": "security",
+      "headline": "Celah kritis NemesIIS di ASP.NET dan IIS kini dieksploitasi secara massal",
+      "summary": "Celah kritis CVE-2026-142748 (NemesIIS) pada ASP.NET Framework dan IIS mulai dieksploitasi massal beberapa jam setelah Microsoft merilis patch. Cukup dengan satu permintaan HTTP GET tanpa autentikasi, penyerang dapat menjalankan kode dari jarak jauh. Huntress mencatat lebih dari 1.300 host telah disusupi, termasuk dengan pencurian machine key ASP.NET.",
+      "whyItMatters": "Segera pasang patch .NET Framework dan restart server IIS. Utamakan server yang terhubung ke internet (Exchange OWA, SharePoint, RD Web Access, WSUS), lalu ganti machine key karena kunci curian tetap memberi akses setelah patch.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks",
+        "publishedAt": "2026-12-10T07:35:31.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Cisco peringatkan zero-day Secure Email Gateway yang memberi akses root",
+      "summary": "Cisco memperingatkan bahwa zero-day CVE-2026-131530 pada AsyncOS Secure Email Gateway sudah dieksploitasi. Penyerang tanpa autentikasi cukup mengirim email dengan header SMTP yang dimanipulasi untuk menjalankan perintah sebagai root. Perangkat dengan Anti-Spam engine versi sebelum 3.13.3-118 terdampak.",
+      "whyItMatters": "Perbarui Anti-Spam engine, batasi akses ke appliance, dan periksa log firewall serta jaringan karena penyerang dapat menghapus jejak. Bila ada indikasi kompromi, ganti kredensial dan materi kriptografi perangkat.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks",
+        "publishedAt": "2026-12-10T09:44:22.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "F5 laporkan dua celah aktif dieksploitasi, termasuk RCE kritis pada BIG-IP",
+      "summary": "F5 menyatakan dua kerentanan yang memengaruhi BIG-IP Access Policy Manager (APM), AI Guardrails, dan AI Red Team kini dieksploitasi secara aktif. Salah satunya, CVE-2026-144435 (CVSS v3 6,5; CVSS v4 8,5), berada di antarmuka web AI Guardrails dan AI Red Team.",
+      "whyItMatters": "Organisasi pengguna BIG-IP APM atau produk AI F5 perlu segera meninjau advisori F5 dan memprioritaskan pembaruan, terutama pada perangkat yang terekspos ke internet.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+        "publishedAt": "2026-12-10T06:25:53.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "CISA tambahkan enam kerentanan yang aktif dieksploitasi ke katalog KEV",
+      "summary": "CISA menambahkan enam kerentanan ke katalog Known Exploited Vulnerabilities (KEV) berdasarkan bukti eksploitasi aktif. Daftar ini mencakup WhatsApp, kernel Linux (BPF reuseport), Cisco Secure Email Gateway, Microsoft .NET Framework, serta F5 AI Guardrails/Red Team dan BIG-IP APM.",
+      "whyItMatters": "Meski BOD 26-04 hanya mengikat lembaga federal AS, katalog KEV berguna sebagai acuan prioritas patch. Cocokkan daftar ini dengan inventaris aset dan dahulukan sistem yang terekspos publik.",
+      "source": {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+        "publishedAt": "2026-12-09T12:00:00.000Z"
+      }
+    },
+    {
+      "category": "iot",
+      "headline": "Siemens Industrial Edge terdampak celah NGINX2Root, perbaikan belum tersedia",
+      "summary": "Siemens sedang menilai dampak rangkaian kerentanan NGINX2Root pada NGINX terhadap produk Industrial Edge, antara lain Cloud Device, Virtual Device, Own Device, dan Device Kit. Saat ini belum ada perbaikan. Celah dengan skor CVSS v3 hingga 8,1 ini dapat mengganggu layanan dan berpotensi memungkinkan eksekusi kode jarak jauh.",
+      "whyItMatters": "Pengguna Siemens Industrial Edge di lingkungan manufaktur sebaiknya menerapkan mitigasi, misalnya menonaktifkan HTTP/3/QUIC melalui WAF atau reverse proxy, sambil menunggu patch.",
+      "source": {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+        "publishedAt": "2026-12-08T12:00:00.000Z"
+      }
+    }
+  ],
+  "aftechNote": null,
+  "meta": {
+    "model": "claude-opus-5-5",
+    "generatedAt": "2026-12-10T11:08:58.387Z",
+    "reviewed": false
+  }
+}
