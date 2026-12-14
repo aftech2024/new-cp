@@ -1,0 +1,69 @@
+{
+  "slug": "kabar-teknologi-2026-12-14",
+  "date": "2026-12-14",
+  "title": "Kabar Teknologi 14 Desember 2026: Katalog KEV CISA, Sertifikat P-256 Cloudflare, Celah Kritis Vite",
+  "description": "CISA tambah empat celah ke KEV, Cloudflare ganti sertifikat CA P-256, celah Vite curi token AI, Etherscan dibobol, dan gangguan Azure Storage.",
+  "items": [
+    {
+      "category": "security",
+      "headline": "CISA Masukkan Celah PAN-OS, Windows, TeamCity, dan Fortinet ke Katalog KEV",
+      "summary": "CISA menambahkan empat kerentanan yang terbukti dieksploitasi ke katalog Known Exploited Vulnerabilities (KEV). Celahnya ada pada verifikasi tanda tangan Palo Alto PAN-OS, path equivalence di Microsoft Windows, bypass otorisasi JetBrains TeamCity, serta autentikasi Fortinet FortiAnalyzer dan FortiManager. CISA mendorong semua organisasi memprioritaskan perbaikannya.",
+      "whyItMatters": "Produk-produk ini umum dipakai di jaringan perusahaan dan instansi. Inventarisasi perangkat terdampak, terapkan patch segera, dan periksa apakah sistem sudah disusupi sebelum patch dipasang.",
+      "source": {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publishedAt": "2026-12-10T12:00:00.000Z"
+      }
+    },
+    {
+      "category": "cloud",
+      "headline": "Cloudflare Ganti Sertifikat Jelang Penolakan CA P-256 oleh Browser dan Windows",
+      "summary": "Chrome, Apple, dan Edge akan menolak sertifikat dari CA berkurva P-256 mulai 15 Maret 2027, Windows mulai 23 Februari 2027. Cloudflare menerbitkan ulang sertifikat yang dikelolanya paling lambat 15 Januari 2027, sedangkan pelanggan yang memakai sertifikat sendiri harus menggantinya sebelum 23 Februari 2027. Ini bagian dari percepatan migrasi ke kriptografi pasca-kuantum.",
+      "whyItMatters": "Situs yang melewatkan tenggat akan diblokir browser. Periksa rantai sertifikat semua layanan publik, pastikan TLS 1.3 tidak dinonaktifkan, dan cek kesiapan server origin untuk enkripsi pasca-kuantum.",
+      "source": {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/pq-your-domain",
+        "publishedAt": "2026-12-11T15:59:41.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Celah Kritis Vite Dieksploitasi untuk Mencuri Token Alat Coding AI",
+      "summary": "Pelaku ancaman mengeksploitasi CVE-2026-140097 (CVSS 9,1), kerentanan improper escaping kritis pada Vite yang baru di-patch, untuk memasang implant baru. Implant ini dirancang mencuri kredensial dan token milik alat coding AI seperti Claude Code, OpenAI Codex, Google Antigravity, dan Gemini CLI.",
+      "whyItMatters": "Tim pengembang yang memakai Vite dan asisten coding AI perlu segera memperbarui Vite, lalu meninjau dan merotasi token serta kredensial alat AI di mesin pengembang.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+        "publishedAt": "2026-12-14T07:57:25.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Etherscan Akui Sebagian Server Dibobol Lewat Celah ASP.NET dan IIS",
+      "summary": "Etherscan, penjelajah blockchain Ethereum, mengungkapkan bahwa sebagian servernya disusupi melalui dua celah Microsoft yang baru diumumkan: NemesIIS (CVE-2026-142748) pada ASP.NET dan IIS2Bleed (CVE-2026-145705) pada Internet Information Services (IIS).",
+      "whyItMatters": "Kedua celah sudah dieksploitasi secara nyata. Organisasi yang menjalankan aplikasi ASP.NET di IIS sebaiknya memprioritaskan patch dan memeriksa tanda penyusupan pada server yang terhubung ke internet.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+        "publishedAt": "2026-12-14T10:03:00.000Z"
+      }
+    },
+    {
+      "category": "cloud",
+      "headline": "Gangguan Azure Storage Lumpuhkan Belasan Layanan Azure di Banyak Region",
+      "summary": "Sejak 13 Desember 2026 pukul 17.30 UTC, gangguan Azure Storage membuat sedikitnya selusin layanan, antara lain Virtual Machines, Azure SQL Database, Key Vault, dan Azure Backup, tak dapat diakses di semua lokasi kecuali Tiongkok. Microsoft menduga penyebabnya bug dari perubahan pada host agent RDAgent. Insiden dinyatakan sebagian besar teratasi pukul 04.30 UTC esok harinya.",
+      "whyItMatters": "Satu komponen bermasalah dapat menjatuhkan banyak layanan sekaligus, termasuk backup. Tinjau arsitektur ketahanan, rencana pemulihan, dan ketentuan SLA untuk beban kerja kritis di cloud.",
+      "source": {
+        "name": "The Register",
+        "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+        "publishedAt": "2026-12-13T22:22:10.000Z"
+      }
+    }
+  ],
+  "aftechNote": null,
+  "meta": {
+    "model": "claude-opus-5-5",
+    "generatedAt": "2026-12-14T10:32:33.977Z",
+    "reviewed": false
+  }
+}
