@@ -1,0 +1,69 @@
+{
+  "slug": "kabar-teknologi-2026-12-17",
+  "date": "2026-12-17",
+  "title": "Kabar Teknologi 17 Desember 2026: Celah VPN Cisco ASA, FortiWeb Dieksploitasi, Gemini Titanium",
+  "description": "Celah Cisco ASA/FTD dan FortiWeb dieksploitasi, CISA tambah 22 celah ke KEV, celah kernel Linux Dirty Wrap, dan model AI Gemini Titanium.",
+  "items": [
+    {
+      "category": "security",
+      "headline": "Celah VPN Cisco ASA dan FTD Berskor CVSS 10.0 Sudah Dieksploitasi",
+      "summary": "Cisco memperingatkan bahwa celah kritis CVE-2026-131524 (CVSS 10.0) pada Secure Firewall ASA dan FTD telah dieksploitasi. Celah ini berada di web server VPN, yang berjalan saat remote-access VPN diaktifkan. Penyerang jarak jauh tanpa login dapat menjalankan kode sebagai root atau membuat perangkat crash.",
+      "whyItMatters": "Pengguna ASA/FTD dengan remote-access VPN aktif perlu segera mendata perangkat yang terdampak, mengikuti advisori Cisco, dan memeriksa tanda kompromi.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "publishedAt": "2026-12-16T18:49:03.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Celah FortiWeb Dieksploitasi untuk Membuat Akun Admin Palsu",
+      "summary": "Celah bypass autentikasi CVE-2026-142383 (CVSS 9.8) di antarmuka manajemen FortiWeb, yang ditambal Fortinet pada 9 Desember, kini dieksploitasi setelah PoC beredar. Menurut Lava Security, penyerang membuat akun admin palsu dan mencuri backup konfigurasi berisi kredensial serta kunci privat TLS. Mereka lalu membuka akses ke aplikasi internal.",
+      "whyItMatters": "Patch tidak menghapus akun admin buatan penyerang. Setelah update, batasi akses manajemen dan periksa akun admin asing. Jika ada kompromi, rotasi kredensial dan terbitkan ulang sertifikat.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts",
+        "publishedAt": "2026-12-16T20:42:34.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "CISA Tambahkan 22 Celah yang Dieksploitasi Aktif ke Katalog KEV",
+      "summary": "CISA memasukkan 22 kerentanan ke katalog Known Exploited Vulnerabilities berdasarkan bukti eksploitasi aktif. Produk yang terdampak antara lain Cisco ASA/FTD, FortiWeb, SAP NetWeaver, F5 BIG-IP, Veeam Service Provider Console, Microsoft Windows, Next.js, Grafana, Apache Tomcat, dan Apache HTTP Server.",
+      "whyItMatters": "Arahan BOD 26-04 hanya mengikat lembaga federal AS, tetapi katalog KEV tetap berguna sebagai acuan prioritas patch. Cocokkan daftar ini dengan inventaris aset, terutama sistem yang terekspos publik.",
+      "source": {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+        "publishedAt": "2026-12-16T12:00:00.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Celah Kernel Linux 'Dirty Wrap' Beri Akses Root ke Pengguna Biasa",
+      "summary": "Celah CVE-2026-145930 yang dinamai Dirty Wrap berada di komponen kTLS kernel Linux. Celah ini memungkinkan pengguna lokal tanpa hak istimewa memperoleh akses root pada sistem terdampak di berbagai distribusi besar. Seorang peneliti juga melaporkan dapat memakainya untuk keluar dari container Docker ke host dalam kondisi tertentu.",
+      "whyItMatters": "Tim TI perlu memantau dan menerapkan pembaruan kernel dari vendor distribusi Linux yang dipakai, terutama di server multi-pengguna dan host container.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+        "publishedAt": "2026-12-16T19:26:51.000Z"
+      }
+    },
+    {
+      "category": "ai",
+      "headline": "Google Perkenalkan Gemini Titanium, Model AI Khusus Pertahanan Siber",
+      "summary": "Google meluncurkan Gemini Titanium, model AI untuk keamanan siber. Model ini hanya tersedia bagi mitra yang lolos verifikasi melalui tier baru Fairwind Beacon. Dalam uji coba 48 jam, lima peneliti keamanan menemukan lebih dari 100 zero-day pada sistem kritis dengan model ini, dan temuannya diproses lewat responsible disclosure.",
+      "whyItMatters": "AI kini mempercepat penemuan dan eksploitasi celah. Organisasi perlu mempercepat siklus patch serta memperkuat pemantauan sistem yang terekspos internet.",
+      "source": {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "publishedAt": "2026-12-16T16:00:00.000Z"
+      }
+    }
+  ],
+  "aftechNote": null,
+  "meta": {
+    "model": "claude-opus-5-5",
+    "generatedAt": "2026-12-17T03:04:05.009Z",
+    "reviewed": false
+  }
+}
