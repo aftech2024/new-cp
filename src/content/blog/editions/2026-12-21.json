@@ -1,0 +1,69 @@
+{
+  "slug": "kabar-teknologi-2026-12-21",
+  "date": "2026-12-21",
+  "title": "Kabar Teknologi 21 Desember 2026: Kerentanan Ignition, CVE Aktif, Gangguan RPKI",
+  "description": "Fokus keamanan: kerentanan gateway Ignition dan 10 CVE aktif, serta incident gangguan rute internet RPKI.",
+  "items": [
+    {
+      "category": "security",
+      "headline": "Kerentanan Tidak Validasi Perizinan pada Gateway Ignition",
+      "summary": "CISA mengidentifikasi kerentanan pada gateway Ignition yang memungkinkan pengguna melakukan operasi basis data tanpa izin yang dimaksudkan.",
+      "whyItMatters": "Manajemen Sistem OT perlu mengupdate ke versi 8.3.11 untuk mengamankan akses basis data dan memprioritaskan patching otomatis di lingkungan industri.",
+      "source": {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+        "publishedAt": "2026-12-17T12:00:00.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "CISA Tambah 10 CVE Berbahaya dalam Katalog Eksploitasi Aktif",
+      "summary": "CISA menambah 10 kerentanan, terutama dari Mitel MiCollab dan Acronis Backup, yang telah dikaitkan dengan eksploitasi aktif dan penyerangan.",
+      "whyItMatters": "Perusahaan titik puncak perlu mempercepat patching Mitel dan Acronis, serta mengevaluasi sistem terpapar risiko lanjutan sesuai kebijakan keamanan.",
+      "source": {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "publishedAt": "2026-12-18T12:00:00.000Z"
+      }
+    },
+    {
+      "category": "cloud",
+      "headline": "Gangguan Rute Internet Akibat Validitas Sertifikat RPKI",
+      "summary": "Insiden sertifikat trust anchor RIPE menyebabkan putusnya validasi RPKI pada software Routinator, membekukan data RPKI dan merusak validasi rute.",
+      "whyItMatters": "Tim jaringan harus melakukan verifikasi stabilitas peering internet. Pertimbangkan rencana cadangan saat terjadi kegagalan validitas sertifikat root.",
+      "source": {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/bgp-during-rpki-outage",
+        "publishedAt": "2026-12-18T16:45:08.000Z"
+      }
+    },
+    {
+      "category": "ai",
+      "headline": "Kerentanan LiteLLM Bisa Mengizinkan Admin Mengambil Kendali",
+      "summary": "Kerentanan pada proxy open-source LiteLLM memungkinkan penyerang mengakses halaman admin gateway dan mencuri kunci API penyedia AI yang disimpan.",
+      "whyItMatters": "Amankan gerbang mikro AI internal. Lakukan patching segera dan pantau aktivitas aneh pada layanan gateway integrasi AI untuk mencegah kebocoran data.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "publishedAt": "2026-12-18T12:02:23.000Z"
+      }
+    },
+    {
+      "category": "software",
+      "headline": "Fitur Adaptif Review Kode GitHub Masuk Mode Standar",
+      "summary": "Fitur review kode Adaptif akan menjadi standar bawaan simulasi model di GitHub Copilot mulai Januari 2027 untuk menyeimbangkan biaya dan kualitas.",
+      "whyItMatters": "Tim pengembang dapat memanfaatkan konfigurasi otomatis dan memantau pemakaian kredit AI agar biaya konsumsi model tetap terkendali skala penggunaan.",
+      "source": {
+        "name": "GitHub Blog",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+        "publishedAt": "2026-12-17T23:34:10.000Z"
+      }
+    }
+  ],
+  "aftechNote": null,
+  "meta": {
+    "model": "aftechcombo",
+    "generatedAt": "2026-12-21T01:53:26.888Z",
+    "reviewed": false
+  }
+}
