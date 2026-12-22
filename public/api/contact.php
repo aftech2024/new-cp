@@ -10,7 +10,7 @@ declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
 
 // ---- config (edit before deploy) --------------------------------------
-$RECIPIENT_EMAIL = 'aftech.daya@gmail.com';
+$RECIPIENT_EMAIL = 'support@aftech.co.id';
 // Envelope sender — must be on our own domain so SPF/DMARC can align.
 // (Without this, PHP mail() sends from the server hostname, SPF fails,
 // DMARC fails, and Gmail files the message as spam.)
