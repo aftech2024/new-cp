@@ -1,0 +1,69 @@
+{
+  "slug": "kabar-teknologi-2026-12-24",
+  "date": "2026-12-24",
+  "title": "Kabar Teknologi 24 Desember 2026: Kerentanan Baru, AI Baru, WAF",
+  "description": "Pembaruan teknologi terbaru",
+  "items": [
+    {
+      "category": "security",
+      "headline": "Vulnerabilitas Baru Ditambahkan",
+      "summary": "CISA menambahkan empat kerentanan baru ke katalog Known Exploited Vulnerabilities (KEV) berdasarkan bukti eksploitasi aktif. Kerentanan ini dapat dieksploitasi oleh aktor cyber berbahaya dan berpotensi menimbulkan risiko signifikan bagi perusahaan. CISA mendorong semua organisasi untuk mengadopsi manajemen kerentanan berbasis risiko dan memprioritaskan perbaikan kerentanan di katalog KEV.",
+      "whyItMatters": "Organisasi perlu memeriksa dan memperbarui sistem mereka untuk menghindari eksploitasi kerentanan ini. Mereka juga perlu memprioritaskan perbaikan kerentanan berdasarkan risiko untuk mengurangi potensi serangan cyber.",
+      "source": {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publishedAt": "2026-12-23T12:00:00.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Vulnerabilitas Baru Ditambahkan ke Katalog",
+      "summary": "CISA menambahkan dua kerentanan baru ke katalog Known Exploited Vulnerabilities (KEV) berdasarkan bukti eksploitasi aktif. Kerentanan ini dapat dieksploitasi oleh aktor cyber berbahaya dan berpotensi menimbulkan risiko signifikan bagi perusahaan.",
+      "whyItMatters": "Organisasi perlu memeriksa dan memperbarui sistem mereka untuk menghindari eksploitasi kerentanan ini.",
+      "source": {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "publishedAt": "2026-12-22T12:00:00.000Z"
+      }
+    },
+    {
+      "category": "cloud",
+      "headline": "Teknologi AI Baru dari Cloudflare",
+      "summary": "Cloudflare meluncurkan teknologi AI baru yang dapat memproses permintaan dengan lebih cepat dan efisien. Teknologi ini menggunakan arsitektur TEPD disaggregation untuk memproses permintaan dengan lebih baik.",
+      "whyItMatters": "Organisasi dapat menggunakan teknologi ini untuk meningkatkan kinerja dan efisiensi sistem mereka.",
+      "source": {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/tepd-disaggregation",
+        "publishedAt": "2026-12-23T20:11:04.000Z"
+      }
+    },
+    {
+      "category": "cloud",
+      "headline": "Autonomous WAF dari Cloudflare",
+      "summary": "Cloudflare meluncurkan Autonomous WAF, sebuah fitur baru yang dapat mendeteksi dan mencegah serangan cyber dengan lebih baik. Fitur ini menggunakan analisis lalu lintas untuk mendeteksi pola serangan.",
+      "whyItMatters": "Organisasi dapat menggunakan fitur ini untuk meningkatkan keamanan sistem mereka dan mencegah serangan cyber.",
+      "source": {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/autonomous-waf",
+        "publishedAt": "2026-12-22T20:50:57.000Z"
+      }
+    },
+    {
+      "category": "cloud",
+      "headline": "Pembaruan AI dan Orkestrasi dari Google Cloud",
+      "summary": "Google Cloud meluncurkan pembaruan AI dan orkestrasi yang dapat membantu organisasi meningkatkan kinerja dan efisiensi sistem mereka. Pembaruan ini termasuk fitur-fitur seperti Agent Substrate dan Ray on GKE.",
+      "whyItMatters": "Organisasi dapat menggunakan pembaruan ini untuk meningkatkan kinerja dan efisiensi sistem mereka.",
+      "source": {
+        "name": "Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month",
+        "publishedAt": "2026-12-21T17:00:00.000Z"
+      }
+    }
+  ],
+  "aftechNote": null,
+  "meta": {
+    "model": "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "generatedAt": "2026-12-24T03:02:07.745Z",
+    "reviewed": false
+  }
+}
