@@ -1,0 +1,69 @@
+{
+  "slug": "kabar-teknologi-2026-12-28",
+  "date": "2026-12-28",
+  "title": "Kabar Teknologi 28 Desember 2026: Serangan Cyber, Pelanggaran Data, Chip AI",
+  "description": "Berita teknologi terbaru tentang serangan cyber dan pelanggaran data",
+  "items": [
+    {
+      "category": "security",
+      "headline": "Sistem Orlando Health Diserang",
+      "summary": "Orlando Health, sistem kesehatan di Florida, mengonfirmasi bahwa gangguan pada sistem mereka disebabkan oleh serangan cyber yang menggunakan alat ARTEX yang dipowered oleh AI. Serangan ini memaksa organisasi untuk mengambil sistem IT mereka offline.",
+      "whyItMatters": "Organisasi di Indonesia perlu meningkatkan kewaspadaan terhadap serangan cyber yang menggunakan alat ARTEX dan memastikan bahwa sistem keamanan mereka sudah memadai untuk menghadapi ancaman tersebut.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+        "publishedAt": "2026-12-26T16:49:38.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "Pelanggaran Data Vodafone",
+      "summary": "Vodafone, perusahaan telekomunikasi asal Inggris, mengonfirmasi bahwa mereka mengalami pelanggaran data yang mempengaruhi kurang dari 25.000 pelanggan di UK, dan memaparkan informasi pribadi, detail rekening bank, dan informasi kartu pembayaran.",
+      "whyItMatters": "Organisasi di Indonesia perlu memeriksa keamanan data mereka dan memastikan bahwa mereka memiliki prosedur yang memadai untuk menghadapi pelanggaran data.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+        "publishedAt": "2026-12-27T16:40:59.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "CISA Pesan Perbaikan Urgent",
+      "summary": "CISA, badan keamanan siber AS, meminta perbaikan urgent untuk dua kerentanan zero-day pada Quantum CatDV, yang dapat memungkinkan pelaku ancaman membuat akun administrator dan mengakses aplikasi.",
+      "whyItMatters": "Organisasi di Indonesia perlu segera memperbaiki kerentanan zero-day pada Quantum CatDV untuk mencegah serangan cyber.",
+      "source": {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days",
+        "publishedAt": "2026-12-24T12:34:14.000Z"
+      }
+    },
+    {
+      "category": "ai",
+      "headline": "Chip Analog untuk AI",
+      "summary": "Mythic AI akan meluncurkan chip analog untuk mengolah data AI, yang dapat mengurangi konsumsi daya dan meningkatkan kecepatan pengolahan data.",
+      "whyItMatters": "Organisasi di Indonesia perlu mempertimbangkan penggunaan chip analog untuk AI untuk meningkatkan efisiensi dan kecepatan pengolahan data.",
+      "source": {
+        "name": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/analog-ai-chips",
+        "publishedAt": "2026-12-26T15:00:02.000Z"
+      }
+    },
+    {
+      "category": "iot",
+      "headline": "Komputasi Edge untuk Fleets",
+      "summary": "Komputasi edge dapat membantu fleets mengolah data secara lebih efisien dan mengurangi biaya, dengan memproses data secara lokal pada perangkat edge.",
+      "whyItMatters": "Organisasi di Indonesia perlu mempertimbangkan penggunaan komputasi edge untuk mengolah data fleets secara lebih efisien dan mengurangi biaya.",
+      "source": {
+        "name": "IoT Business News",
+        "url": "https://iotbusinessnews.com/2026/12/27/video-telematics-why-edge-computing-matters-for-connected-fleets",
+        "publishedAt": "2026-12-27T15:29:33.000Z"
+      }
+    }
+  ],
+  "aftechNote": null,
+  "meta": {
+    "model": "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "generatedAt": "2026-12-28T02:43:04.266Z",
+    "reviewed": false
+  }
+}
