@@ -1,0 +1,69 @@
+{
+  "slug": "kabar-teknologi-2026-12-31",
+  "date": "2026-12-31",
+  "title": "Kabar Teknologi 31 Desember 2026: Kerentanan Kriptografi, Drone, AI",
+  "description": "Berita terbaru teknologi dan keamanan siber",
+  "items": [
+    {
+      "category": "security",
+      "headline": "CISA Tambah 8 Kerentanan",
+      "summary": "CISA menambah 8 kerentanan baru ke katalog Known Exploited Vulnerabilities (KEV). Kerentanan ini telah dieksploitasi oleh aktor cyber berbahaya. CISA meminta organisasi untuk memprioritaskan perbaikan kerentanan ini.",
+      "whyItMatters": "Organisasi harus memeriksa dan memperbaiki kerentanan ini untuk menghindari serangan cyber.",
+      "source": {
+        "name": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "publishedAt": "2026-12-30T12:00:00.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "NSA Peringatkan Kerentanan Kriptografi",
+      "summary": "NSA memperingatkan bahwa penemuan matematika oleh laboratorium AI membuat beberapa algoritma kriptografi yang umum digunakan berisiko. Badan ini meminta organisasi untuk beralih ke kriptografi pasca-kuantum.",
+      "whyItMatters": "Organisasi harus memeriksa penggunaan algoritma kriptografi yang rentan dan mempertimbangkan untuk beralih ke kriptografi pasca-kuantum.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography",
+        "publishedAt": "2026-12-30T22:47:28.000Z"
+      }
+    },
+    {
+      "category": "security",
+      "headline": "NSA dan CISA Peringatkan Kerentanan Kriptografi",
+      "summary": "NSA dan CISA memperingatkan bahwa algoritma kriptografi P-256 dan Ed25519 telah didepresiasi oleh NIST dan akan tidak diizinkan untuk digunakan pada tahun 2027.",
+      "whyItMatters": "Organisasi harus memeriksa penggunaan algoritma kriptografi yang rentan dan mempertimbangkan untuk beralih ke algoritma yang lebih aman.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "publishedAt": "2026-12-31T02:17:50.000Z"
+      }
+    },
+    {
+      "category": "ai",
+      "headline": "Google Rilis 60 Pengumuman Besar di 2026",
+      "summary": "Google merilis 60 pengumuman besar di tahun 2026, termasuk fitur baru untuk Gemini dan pengembangan AI.",
+      "whyItMatters": "Organisasi dapat mempertimbangkan untuk menggunakan teknologi AI dari Google untuk meningkatkan operasional mereka.",
+      "source": {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+        "publishedAt": "2026-12-29T15:00:00.000Z"
+      }
+    },
+    {
+      "category": "drone",
+      "headline": "Prediksi Industri Drone di 2027",
+      "summary": "SkyfireAI memprediksi bahwa industri drone akan terus berkembang di tahun 2027, dengan peningkatan adopsi teknologi autonomy dan penggunaan drone di berbagai sektor.",
+      "whyItMatters": "Organisasi dapat mempertimbangkan untuk menggunakan drone dan teknologi autonomy untuk meningkatkan operasional mereka.",
+      "source": {
+        "name": "DroneLife",
+        "url": "https://dronelife.com/2026/12/30/2027-drone-industry-predictions-skyfireai",
+        "publishedAt": "2026-12-30T20:00:43.000Z"
+      }
+    }
+  ],
+  "aftechNote": null,
+  "meta": {
+    "model": "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "generatedAt": "2026-12-31T03:28:34.522Z",
+    "reviewed": false
+  }
+}
